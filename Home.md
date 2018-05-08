@@ -33,6 +33,14 @@ Week 10 was our midterm Exam
 
 [Week 15](https://github.com/Quraish313/week15)
 
+Final Project with my team mates
+Project: File Server
+Myself (Supporting)
+Othman (Documentation)
+Asante (Supporting)
+Axio1 (Researcher)
+
+
 Class Attendance:
 01/10/2018,(present)
 01/17/2018,(present)
